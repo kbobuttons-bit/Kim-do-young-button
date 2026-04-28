@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Hitter Button Kit</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="game-card" id="gameCard">
+        <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+        <div class="frame-runner" id="frameRunner" aria-hidden="true"></div>
+        <header class="scoreboard">
+          <div class="scoreboard__brand">
+            <p class="scoreboard__label">ARCADE HITTER MODE</p>
+            <div class="scoreboard__headline">
+              <h1 class="scoreboard__title" id="playerName">PLAYER</h1>
+              <span class="scoreboard__number" id="jerseyNumber">00</span>
+            </div>
+            <p class="scoreboard__team" id="teamName">TEAM</p>
+          </div>
+          <div class="countboard" aria-label="count board">
+            <div class="countboard__row">
+              <span>B</span>
+              <div class="countboard__lights" id="ballLights"></div>
+            </div>
+            <div class="countboard__row">
+              <span>S</span>
+              <div class="countboard__lights" id="strikeLights"></div>
+            </div>
+            <div class="countboard__row">
+              <span>O</span>
+              <div class="countboard__lights" id="outLights"></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-panel">
+          <div class="hero-panel__overlay"></div>
+          <div class="hero-panel__number" id="heroNumber" aria-hidden="true">00</div>
+          <div class="hero-panel__photo" id="heroPhoto" aria-hidden="true">
+            <div class="hero-panel__silhouette">
+              <span class="silhouette__head"></span>
+              <span class="silhouette__torso"></span>
+              <span class="silhouette__arm"></span>
+              <span class="silhouette__bat"></span>
+            </div>
+          </div>
+          <div class="hero-panel__diamond" aria-hidden="true">
+            <span class="base base--first"></span>
+            <span class="base base--second"></span>
+            <span class="base base--third"></span>
+            <span class="base base--home"></span>
+          </div>
+          <div class="hero-panel__content">
+            <p class="hero-panel__inning" id="heroEyebrow">BOTTOM 9TH</p>
+            <p class="hero-panel__prompt" id="statusLine">한 방으로 승부를 뒤집어보세요.</p>
+            <div class="result-display" id="resultDisplay" aria-live="polite">
+              <span class="result-display__tag" id="resultTag">READY</span>
+              <h2 class="result-display__title" id="resultTitle">PRESS SWING</h2>
+              <p class="result-display__text" id="resultText">
+                버튼을 눌러 타격 결과를 확인하세요.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats-panel" aria-label="player stats">
+          <article class="stat-box">
+            <span class="stat-box__label">AVG</span>
+            <strong class="stat-box__value" id="statAvg">.000</strong>
+          </article>
+          <article class="stat-box">
+            <span class="stat-box__label">HR</span>
+            <strong class="stat-box__value" id="statHr">0</strong>
+          </article>
+          <article class="stat-box">
+            <span class="stat-box__label">OPS</span>
+            <strong class="stat-box__value" id="statOps">.000</strong>
+          </article>
+          <article class="stat-box">
+            <span class="stat-box__label">SB</span>
+            <strong class="stat-box__value" id="statSteal">0</strong>
+          </article>
+        </section>
+
+        <section class="click-panel" aria-label="click stats">
+          <article class="click-box">
+            <span class="click-box__label">누적 클릭수</span>
+            <strong class="click-box__value" id="totalClicks">0</strong>
+          </article>
+          <article class="click-box">
+            <span class="click-box__label">오늘 클릭수</span>
+            <strong class="click-box__value" id="todayClicks">0</strong>
+          </article>
+        </section>
+
+        <section class="swing-zone">
+          <button class="swing-button" id="swingButton" type="button">
+            <span class="swing-button__spark swing-button__spark--left"></span>
+            <span class="swing-button__spark swing-button__spark--right"></span>
+            <span class="swing-button__label" id="swingButtonLabel">SWING</span>
+            <span class="swing-button__sub" id="swingButtonSub">TAP TO HIT</span>
+          </button>
+          <p class="swing-zone__hint">전년도 타자 지표를 참고한 아케이드 확률로 결과가 정해집니다.</p>
+        </section>
+      </section>
+    </main>
+
+    <script src="./config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
